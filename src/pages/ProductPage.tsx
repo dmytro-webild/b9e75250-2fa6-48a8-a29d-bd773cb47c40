@@ -60,7 +60,7 @@ const defaultProduct: ProductData = {
       icon: "file",
       title: "5 editable Word resume templates",
       count: "5 Templates",
-      description: "Standardized resume layouts ready to customize for your target roles in Word and PDF formats.",
+      description: "Five editable Word resume templates you can customize for your target role.",
     },
     {
       icon: "help",
