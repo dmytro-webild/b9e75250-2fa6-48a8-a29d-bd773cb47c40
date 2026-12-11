@@ -9,15 +9,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #3a3035;
-  --primary-cta-text: #ffffff;
-  --secondary-cta: #ffffff;
-  --secondary-cta-text: #2a2226;
-  --background-accent: #ff9ec4;
+  --primary-cta: #f2eee6;
+  --primary-cta-text: #171512;
+  --secondary-cta: #221f1b;
+  --secondary-cta-text: #f2eee6;
+  --background-accent: #ffb36b;
 
-  --background: #f6ecef;
-  --foreground: #2a2226;
-  --card: #ffffff;
+  --background: #171512;
+  --foreground: #f2eee6;
+  --card: #221f1b;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -25,20 +25,20 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #fbf6f8;
-  --muted-foreground: #64575d;
+  --muted: #1c1a17;
+  --muted-foreground: #b0a898;
   --accent: var(--background-accent);
-  --accent-foreground: #2a2226;
-  --deep: #3a3035;
+  --accent-foreground: #26231d;
+  --deep: #2f2b26;
   --deep-foreground: #ffffff;
   --destructive: #e5484d;
   --destructive-foreground: #161616;
-  --border: #ebdfe4;
+  --border: #36312b;
   --input: #d8dde5;
   --ring: var(--primary-cta);
 
-  --font-heading: "Bricolage Grotesque", "Inter Display", ui-sans-serif, system-ui, sans-serif;
-  --font-body: "Inter", "Inter Display", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Geist", "Inter Display", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Geist", "Inter Display", ui-sans-serif, system-ui, sans-serif;
   --heading-weight: 400;
   --heading-tracking: -0.04em;
   --heading-leading: 1.2;
@@ -125,7 +125,7 @@
     margin: 0;
     background-color: var(--background);
     color: var(--foreground);
-    font-family: "Inter", "Inter Display", ui-sans-serif, system-ui, sans-serif;
+    font-family: "Geist", "Inter Display", ui-sans-serif, system-ui, sans-serif;
     font-weight: 400;
     font-optical-sizing: auto;
     letter-spacing: 0;
@@ -133,7 +133,7 @@
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Bricolage Grotesque", "Inter Display", ui-sans-serif, system-ui, sans-serif;
+    font-family: "Geist", "Inter Display", ui-sans-serif, system-ui, sans-serif;
     font-weight: var(--heading-weight);
     letter-spacing: var(--heading-tracking);
     line-height: var(--heading-leading);
@@ -324,12 +324,12 @@
 
   [data-tone="deep"] {
     --foreground: var(--deep-foreground);
-    --muted-foreground: #64575d;
+    --muted-foreground: #b0a898;
   }
 
   [data-tone="deep"] :is(.bg-card, .kit-card) {
     --foreground: var(--card-foreground);
-    --muted-foreground: #64575d;
+    --muted-foreground: #b0a898;
   }
 
   [data-tone="deep"] .btn-primary {
