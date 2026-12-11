@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Syne:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Syne:wght@400;500;600;700&family=Unbounded:wght@400;500;600;700&family=Inter+Tight:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -9,15 +9,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #f3eee9;
-  --primary-cta-text: #181513;
-  --secondary-cta: #231f1c;
-  --secondary-cta-text: #f3eee9;
-  --background-accent: #ffb48c;
+  --primary-cta: #eaf4f4;
+  --primary-cta-text: #111818;
+  --secondary-cta: #1b2424;
+  --secondary-cta-text: #eaf4f4;
+  --background-accent: #5fe0d0;
 
-  --background: #181513;
-  --foreground: #f3eee9;
-  --card: #231f1c;
+  --background: #111818;
+  --foreground: #eaf4f4;
+  --card: #1b2424;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -25,20 +25,20 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #1d1a17;
-  --muted-foreground: #b3a99f;
+  --muted: #161e1e;
+  --muted-foreground: #a3b3b3;
   --accent: var(--background-accent);
-  --accent-foreground: #2a2522;
-  --deep: #322c27;
-  --deep-foreground: #fffdfa;
+  --accent-foreground: #0f1f1f;
+  --deep: #263232;
+  --deep-foreground: #ffffff;
   --destructive: #e5484d;
   --destructive-foreground: #161616;
-  --border: #342e29;
+  --border: #2c3838;
   --input: #d8dde5;
   --ring: var(--primary-cta);
 
-  --font-heading: "Syne", "Inter Display", ui-sans-serif, system-ui, sans-serif;
-  --font-body: "Inter", "Inter Display", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Unbounded", "Inter Display", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter Tight", "Inter Display", ui-sans-serif, system-ui, sans-serif;
   --heading-weight: 400;
   --heading-tracking: -0.04em;
   --heading-leading: 1.2;
@@ -125,7 +125,7 @@
     margin: 0;
     background-color: var(--background);
     color: var(--foreground);
-    font-family: "Inter", "Inter Display", ui-sans-serif, system-ui, sans-serif;
+    font-family: "Inter Tight", "Inter Display", ui-sans-serif, system-ui, sans-serif;
     font-weight: 400;
     font-optical-sizing: auto;
     letter-spacing: 0;
@@ -133,7 +133,7 @@
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Syne", "Inter Display", ui-sans-serif, system-ui, sans-serif;
+    font-family: "Unbounded", "Inter Display", ui-sans-serif, system-ui, sans-serif;
     font-weight: var(--heading-weight);
     letter-spacing: var(--heading-tracking);
     line-height: var(--heading-leading);
@@ -324,12 +324,12 @@
 
   [data-tone="deep"] {
     --foreground: var(--deep-foreground);
-    --muted-foreground: #b3a99f;
+    --muted-foreground: #a3b3b3;
   }
 
   [data-tone="deep"] :is(.bg-card, .kit-card) {
     --foreground: var(--card-foreground);
-    --muted-foreground: #b3a99f;
+    --muted-foreground: #a3b3b3;
   }
 
   [data-tone="deep"] .btn-primary {
