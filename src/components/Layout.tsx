@@ -11,28 +11,24 @@ export default function Layout() {
           navItems={[
             {
               name: "Catalog",
-              href: "#gallery-tilt-cards"
+              href: "/product/2027-job-ready-kit"
             },
             {
               name: "Why GUGANEX",
-              href: "#services"
+              href: "/#features"
             },
             {
               name: "About",
-              href: "#about"
-            },
-            {
-              name: "Reviews",
-              href: "#customers"
+              href: "/#about"
             },
             {
               name: "FAQ",
-              href: "#faq-tray-accordion-1"
+              href: "/#faq"
             }
           ]}
           cta={{
-            text: "Explore Assets",
-            href: "#gallery-tilt-cards"
+            text: "Explore Catalog",
+            href: "/product/2027-job-ready-kit"
           }}
           introDelay={1.2}
         />
@@ -49,20 +45,12 @@ export default function Layout() {
               title: "Products",
               links: [
                 {
-                  text: "UI Kits & Design System",
-                  href: "#gallery-tilt-cards"
+                  text: "The 2027 Job-Ready Kit",
+                  href: "/product/2027-job-ready-kit"
                 },
                 {
-                  text: "3D Asset Packs",
-                  href: "#gallery-tilt-cards"
-                },
-                {
-                  text: "SaaS Boilerplates",
-                  href: "#gallery-tilt-cards"
-                },
-                {
-                  text: "Developer Components",
-                  href: "#gallery-tilt-cards"
+                  text: "Get the Kit · ₹199",
+                  href: "https://superprofile.bio/vp/2027-job-ready-kit"
                 }
               ]
             },
@@ -71,15 +59,15 @@ export default function Layout() {
               links: [
                 {
                   text: "About GUGANEX",
-                  href: "#about"
+                  href: "/#about"
                 },
                 {
                   text: "Why Us",
-                  href: "#services"
+                  href: "/#features"
                 },
                 {
-                  text: "Creator Reviews",
-                  href: "#customers"
+                  text: "Frequently Asked Questions",
+                  href: "/#faq"
                 }
               ]
             },
@@ -87,33 +75,12 @@ export default function Layout() {
               title: "Support",
               links: [
                 {
-                  text: "Help Center & FAQ",
-                  href: "#faq-tray-accordion-1"
+                  text: "guganexin@gmail.com",
+                  href: "mailto:guganexin@gmail.com"
                 },
                 {
-                  text: "Contact Support",
-                  href: "#statement-dark-panel-board-1"
-                },
-                {
-                  text: "Terms of Service",
-                  href: "#"
-                }
-              ]
-            },
-            {
-              title: "Contact",
-              links: [
-                {
-                  text: "hello@guganex.com",
-                  href: "mailto:hello@guganex.com"
-                },
-                {
-                  text: "+91 80 4958 2031",
-                  href: "tel:+918049582031"
-                },
-                {
-                  text: "Bengaluru, Karnataka",
-                  href: "#statement-dark-panel-board-1"
+                  text: "Email Customer Support",
+                  href: "mailto:guganexin@gmail.com"
                 }
               ]
             }
