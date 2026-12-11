@@ -28,7 +28,7 @@ export default function HomePage() {
             text: "Get the Kit · ₹199",
             href: "https://superprofile.bio/vp/2027-job-ready-kit"
           }}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1796981014430-jzbnkhoc.png"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1796981014430-jzbnkhoc.png?_wi=1"
           imageAlt="The 2027 Job-Ready Kit Cover"
           introDelay={1.2}
           kpis={[]}
@@ -49,7 +49,7 @@ export default function HomePage() {
               date: "₹199 · Instant Download",
               description: "5 Editable Resumes, 100 Interview Q&As with sample answers, and 18 Message Templates for applications & follow-ups. Made for early-career applicants in India.",
               href: "/product/2027-job-ready-kit",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1796981014430-jzbnkhoc.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1796981014430-jzbnkhoc.png?_wi=2",
               imageAlt: "The 2027 Job-Ready Kit Cover"
             }
           ]}
@@ -182,7 +182,7 @@ export default function HomePage() {
               text: "Email Support",
               href: "mailto:guganexin@gmail.com"
             },
-            imageSrc: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1796981014430-jzbnkhoc.png",
+            imageSrc: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1796981014430-jzbnkhoc.png?_wi=3",
             imageAlt: "GUGANEX Support"
           }}
         />
@@ -199,7 +199,7 @@ export default function HomePage() {
             text: "Email Support",
             href: "mailto:guganexin@gmail.com"
           }}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1796981014430-jzbnkhoc.png"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1796981014430-jzbnkhoc.png?_wi=4"
           imageAlt="The 2027 Job-Ready Kit Cover"
         />
       </div>
