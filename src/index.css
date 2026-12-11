@@ -37,8 +37,8 @@
   --input: #d8dde5;
   --ring: var(--primary-cta);
 
-  --font-heading: "Bricolage Grotesque", "Inter Display", ui-sans-serif, system-ui, sans-serif;
-  --font-body: "Inter", "Inter Display", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Unbounded", "Inter Display", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter Tight", "Inter Display", ui-sans-serif, system-ui, sans-serif;
   --heading-weight: 400;
   --heading-tracking: -0.04em;
   --heading-leading: 1.2;
@@ -125,7 +125,7 @@
     margin: 0;
     background-color: var(--background);
     color: var(--foreground);
-    font-family: "Inter", "Inter Display", ui-sans-serif, system-ui, sans-serif;
+    font-family: "Inter Tight", "Inter Display", ui-sans-serif, system-ui, sans-serif;
     font-weight: 400;
     font-optical-sizing: auto;
     letter-spacing: 0;
@@ -133,7 +133,7 @@
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Bricolage Grotesque", "Inter Display", ui-sans-serif, system-ui, sans-serif;
+    font-family: "Unbounded", "Inter Display", ui-sans-serif, system-ui, sans-serif;
     font-weight: var(--heading-weight);
     letter-spacing: var(--heading-tracking);
     line-height: var(--heading-leading);
