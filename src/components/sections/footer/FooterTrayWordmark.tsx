@@ -54,7 +54,7 @@ const FooterTrayWordmark = ({ brand, logoSrc, wordmark, columns = [], copyright,
     <footer aria-label={ariaLabel ?? `${brand} footer`} className={cn("relative bg-background pt-[calc(var(--section-space)/2)] text-foreground", className)}>
       <div className="relative isolate mx-[var(--panel-inset)] mb-[var(--panel-inset)] overflow-hidden rounded-[var(--radius-card)] bg-card pt-[clamp(2.5rem,5vw,4.5rem)] text-card-foreground">
         <div className="mx-auto grid w-[var(--container)] grid-cols-1 gap-x-[var(--gap)] gap-y-[clamp(2.5rem,5vw,3.5rem)] lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
-          <motion.a {...rise(0)} href="#" aria-label={brand} className="flex w-fit min-w-0 items-start">
+          <motion.a {...rise(0)} href="/" aria-label={brand} className="flex w-fit min-w-0 items-start">
             {logoSrc ? (
               <Media src={logoSrc} alt={brand} loading="lazy" decoding="async" className="h-[clamp(2rem,3vw,2.5rem)] w-auto max-w-[60vw] object-contain" />
             ) : (

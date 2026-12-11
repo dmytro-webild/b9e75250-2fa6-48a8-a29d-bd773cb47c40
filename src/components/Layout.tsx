@@ -11,7 +11,7 @@ export default function Layout() {
           navItems={[
             {
               name: "Catalog",
-              href: "/product/2027-job-ready-kit"
+              href: "/#catalog"
             },
             {
               name: "Why GUGANEX",
@@ -28,7 +28,7 @@ export default function Layout() {
           ]}
           cta={{
             text: "Explore Catalog",
-            href: "/product/2027-job-ready-kit"
+            href: "/#catalog"
           }}
           introDelay={1.2}
         />

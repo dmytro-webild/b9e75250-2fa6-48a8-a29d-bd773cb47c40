@@ -22,7 +22,7 @@ export default function HomePage() {
           description="Essential digital guides, editable career templates, and interview toolkits crafted for job-seekers and freshers across India."
           primaryButton={{
             text: "Explore the Catalog",
-            href: "/product/2027-job-ready-kit"
+            href: "/#catalog"
           }}
           secondaryButton={{
             text: "Get the Kit · ₹199",
@@ -37,6 +37,7 @@ export default function HomePage() {
 
       <div id="catalog" data-webild-section="GalleryTiltCards" data-webild-section-id="GalleryTiltCards-1" data-section="catalog">
         <GalleryTiltCards
+          id="catalog"
           tag="Featured Catalog"
           title="The 2027 Job-Ready Kit"
           description="The complete job preparation bundle for students and freshers: 5 editable resumes, 100 interview Q&As, and 18 message templates."
@@ -59,7 +60,7 @@ export default function HomePage() {
       <div id="about" data-webild-section="AboutStatementIconRow" data-webild-section-id="AboutStatementIconRow-1" data-section="about" data-tone="card">
         <AboutStatementIconRow
           className="bg-transparent"
-          title="GUGANEX provides job-seekers and early-career applicants across India with practical, audited digital toolkits to excel in applications and interviews."
+          title="GUGANEX provides job-seekers and early-career applicants across India with practical, structured digital toolkits to excel in applications and interviews."
           items={[
             {
               icon: "download",
@@ -68,7 +69,7 @@ export default function HomePage() {
             },
             {
               icon: "code",
-              title: "Audited templates",
+              title: "Structured templates",
               description: "100 interview Q&As, 18 message scripts, and 5 editable resume formats ready to use."
             },
             {
@@ -98,7 +99,7 @@ export default function HomePage() {
             {
               tag: "Outreach",
               title: "18 Message Templates",
-              description: "Proven copy for job applications, referral requests, and interview follow-ups.",
+              description: "Ready-to-use copy for job applications, referral requests, and interview follow-ups.",
               tags: [
                 "Applications",
                 "Referrals",
@@ -109,7 +110,7 @@ export default function HomePage() {
             },
             {
               title: "5 Editable Resumes",
-              description: "ATS-friendly resume layouts ready to customize for your target roles.",
+              description: "Standardized resume layouts ready to customize for your target roles.",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1796981014429-y7coh56z.png",
               imageAlt: "100 Interview Q&As Sample Page"
             },

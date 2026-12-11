@@ -36,7 +36,6 @@ const defaultProduct: ProductData = {
   title: "The 2027 Job-Ready Kit",
   tagline: "From your first application to your first interview.",
   price: "₹199",
-  originalPrice: "₹499",
   buyUrl: "https://superprofile.bio/vp/2027-job-ready-kit",
   coverImage: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1796981014430-jzbnkhoc.png",
   sampleImages: [
@@ -61,7 +60,7 @@ const defaultProduct: ProductData = {
       icon: "file",
       title: "5 Editable Resumes",
       count: "5 Templates",
-      description: "ATS-friendly resume layouts ready to customize for your target roles in word and pdf formats.",
+      description: "Standardized resume layouts ready to customize for your target roles in Word and PDF formats.",
     },
     {
       icon: "help",
@@ -73,7 +72,7 @@ const defaultProduct: ProductData = {
       icon: "message",
       title: "18 Message Templates",
       count: "18 Scripts",
-      description: "Proven copy for job applications, cold emails, referral requests, and interview follow-ups.",
+      description: "Ready-to-use copy for job applications, cold emails, referral requests, and interview follow-ups.",
     },
   ],
   targetAudience: "Students, freshers, and early-career job-seekers in India looking to stand out.",
@@ -154,9 +153,12 @@ export default function ProductPage({ product = defaultProduct }: ProductPagePro
           >
             <div className="flex flex-col gap-3">
               <div className="flex flex-wrap items-center gap-2">
-                <span className="rounded-full bg-secondary px-3.5 py-1 text-xs font-mono tracking-wider text-secondary-foreground">
+                <a
+                  href="/#catalog"
+                  className="rounded-full bg-secondary px-3.5 py-1 text-xs font-mono tracking-wider text-secondary-foreground transition-opacity hover:opacity-80"
+                >
                   GUGANEX Catalog
-                </span>
+                </a>
                 <span className="rounded-full bg-accent/20 px-3 py-1 font-mono text-xs font-semibold text-accent-foreground flex items-center gap-1.5">
                   <Sparkles className="size-3.5 text-accent" /> Instant Download
                 </span>
@@ -179,13 +181,8 @@ export default function ProductPage({ product = defaultProduct }: ProductPagePro
               <span className="font-[family-name:var(--font-heading)] text-4xl font-semibold tracking-[var(--heading-tracking)] text-foreground">
                 {product.price}
               </span>
-              {product.originalPrice && (
-                <span className="text-lg text-muted-foreground/60 line-through font-mono">
-                  {product.originalPrice}
-                </span>
-              )}
               <span className="ml-auto rounded-full bg-background px-3 py-1 text-xs font-mono text-muted-foreground border border-border">
-                One-time payment
+                One-time price
               </span>
             </div>
 
@@ -197,7 +194,7 @@ export default function ProductPage({ product = defaultProduct }: ProductPagePro
               <ul className="flex flex-col gap-2.5 text-[length:var(--text-body)] text-card-foreground">
                 <li className="flex items-start gap-2.5">
                   <Check className="size-4 shrink-0 text-accent mt-0.5" />
-                  <span><strong>5 Editable Resumes</strong> (ATS-friendly & ready to customize)</span>
+                  <span><strong>5 Editable Resumes</strong> (Standardized & ready to customize)</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <Check className="size-4 shrink-0 text-accent mt-0.5" />
