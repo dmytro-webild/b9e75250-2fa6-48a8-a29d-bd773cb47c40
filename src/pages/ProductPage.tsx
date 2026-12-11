@@ -58,7 +58,7 @@ const defaultProduct: ProductData = {
   features: [
     {
       icon: "file",
-      title: "5 Editable Resumes",
+      title: "5 editable Word resume templates",
       count: "5 Templates",
       description: "Standardized resume layouts ready to customize for your target roles in Word and PDF formats.",
     },
@@ -110,7 +110,7 @@ export default function ProductPage({ product = defaultProduct }: ProductPagePro
                   {product.sampleImages[activeImageIndex].title}
                 </span>
                 <span>
-                  {activeImageIndex + 1} of {product.sampleImages.length} sample pages
+                  {activeImageIndex + 1} of {product.sampleImages.length} previews
                 </span>
               </div>
             </div>
@@ -194,7 +194,7 @@ export default function ProductPage({ product = defaultProduct }: ProductPagePro
               <ul className="flex flex-col gap-2.5 text-[length:var(--text-body)] text-card-foreground">
                 <li className="flex items-start gap-2.5">
                   <Check className="size-4 shrink-0 text-accent mt-0.5" />
-                  <span><strong>5 Editable Resumes</strong> (Standardized & ready to customize)</span>
+                  <span><strong>5 editable Word resume templates</strong> (Standardized & ready to customize)</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <Check className="size-4 shrink-0 text-accent mt-0.5" />
@@ -203,6 +203,10 @@ export default function ProductPage({ product = defaultProduct }: ProductPagePro
                 <li className="flex items-start gap-2.5">
                   <Check className="size-4 shrink-0 text-accent mt-0.5" />
                   <span><strong>18 Message Templates</strong> (Applications, referrals & follow-ups)</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <Check className="size-4 shrink-0 text-accent mt-0.5" />
+                  <span>Includes an interview rehearsal worksheet. Download one ZIP with Word, PDF, and text files.</span>
                 </li>
               </ul>
             </div>
@@ -316,7 +320,7 @@ export default function ProductPage({ product = defaultProduct }: ProductPagePro
             />
 
             <p className="text-white/80 text-[length:var(--text-body-lg)] leading-relaxed">
-              Get instant download access to 5 editable resumes, 100 interview Q&As, and 18 message templates for only ₹199.
+              Get instant download access to 5 editable Word resume templates, 100 interview Q&As, and 18 message templates for only ₹199. Includes an interview rehearsal worksheet. Download one ZIP with Word, PDF, and text files.
             </p>
 
             <a
