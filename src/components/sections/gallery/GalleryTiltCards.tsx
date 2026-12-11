@@ -20,6 +20,7 @@ type Work = {
 };
 
 type GalleryTiltCardsProps = {
+  id?: string;
   tag?: string;
   title: string;
   description?: string;
@@ -50,7 +51,7 @@ const WorkLi = ({ index, reduce, children }: { index: number; reduce: boolean; c
   );
 };
 
-const GalleryTiltCards = ({ tag, title, description, items, linkLabel = "Read case study", ariaLabel, className }: GalleryTiltCardsProps) => {
+const GalleryTiltCards = ({ id, tag, title, description, items, linkLabel = "Read case study", ariaLabel, className }: GalleryTiltCardsProps) => {
   const reduce = useReducedMotion();
   const sectionRef = useRef<HTMLElement>(null);
   usePreloadImages(sectionRef);
@@ -58,7 +59,7 @@ const GalleryTiltCards = ({ tag, title, description, items, linkLabel = "Read ca
   const cols = count === 1 ? "lg:max-w-[40rem] lg:mx-auto" : count === 2 || count === 4 ? "sm:grid-cols-2" : "sm:grid-cols-2 xl:grid-cols-3";
 
   return (
-    <section ref={sectionRef} aria-label={ariaLabel ?? title} data-gallery className={cn("relative bg-background py-[var(--section-space)] text-foreground", className)}>
+    <section id={id} ref={sectionRef} aria-label={ariaLabel ?? title} data-gallery className={cn("relative bg-background py-[var(--section-space)] text-foreground", className)}>
       <div className="mx-auto w-[var(--container)]">
         <div className="mx-auto flex max-w-[44rem] flex-col items-center gap-5 text-center">
           {tag && (
