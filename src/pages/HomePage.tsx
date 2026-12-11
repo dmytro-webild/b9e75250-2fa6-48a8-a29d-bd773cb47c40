@@ -2,6 +2,7 @@ import HeroBoardFrame from "@/components/sections/hero/HeroBoardFrame";
 import GalleryTiltCards from "@/components/sections/gallery/GalleryTiltCards";
 import AboutStatementIconRow from "@/components/sections/about/AboutStatementIconRow";
 import FeaturesBentoWidgets from "@/components/sections/features/FeaturesBentoWidgets";
+import RaggedRevealMenu from "@/components/showcase/RaggedRevealMenu";
 import FaqTrayAccordion from "@/components/sections/faq/FaqTrayAccordion";
 import StatementDarkPanelBoard from "@/components/sections/statement/StatementDarkPanelBoard";
 import ScrollToneBackdrop from "@/components/kit/ScrollToneBackdrop";
@@ -109,8 +110,8 @@ export default function HomePage() {
               ]
             },
             {
-              title: "5 Editable Resumes",
-              description: "Standardized resume layouts ready to customize for your target roles.",
+              title: "Interview Answer Preview",
+              description: "See a sample answer you can adapt for your own interview.",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1796981014429-y7coh56z.png",
               imageAlt: "100 Interview Q&As Sample Page"
             },
@@ -146,6 +147,10 @@ export default function HomePage() {
             }
           ]}
         />
+      </div>
+
+      <div id="quick-menu" data-webild-section="RaggedRevealMenu" data-webild-section-id="RaggedRevealMenu-1" data-section="quick-menu">
+        <RaggedRevealMenu className="bg-transparent" />
       </div>
 
       <div id="faq" data-webild-section="FaqTrayAccordion" data-webild-section-id="FaqTrayAccordion-1" data-section="faq">
