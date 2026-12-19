@@ -80,7 +80,7 @@ const exactDeliverables = [
   },
   {
     title: "200 Interview Q&As & STAR Framework",
-    detail: "Comprehensive interview Q&As covering HR, technical screening, and behavioral rounds with sample answers structured using the proven STAR framework.",
+    detail: "Comprehensive interview Q&As covering HR, technical screening, and behavioral rounds with sample answers structured using the STAR framework.",
     badge: "200 Answers",
     icon: HelpCircle,
   },
@@ -145,11 +145,11 @@ export default function ProductPage() {
   const currentAsset = productAssets[activeAssetIndex];
 
   return (
-    <div className="relative isolate min-h-svh bg-[#FDFBF7] text-[#1A1816] font-sans pt-[clamp(6rem,8vw,8rem)] pb-24 selection:bg-[#E86A24]/20 selection:text-[#E86A24]">
+    <div className="relative isolate min-h-svh bg-[#FDFBF7] text-[#1A1816] font-sans pt-[clamp(4.5rem,6vw,6.5rem)] pb-24 selection:bg-[#E86A24]/20 selection:text-[#E86A24]">
       {/* Editorial Header & Hero Banner */}
       <section className="mx-auto w-[var(--container)]">
-        <div className="border-b border-[#E6E1DA] pb-8 mb-10">
-          <div className="flex flex-wrap items-center justify-between gap-4 mb-4">
+        <div className="border-b border-[#E6E1DA] pb-6 mb-8 sm:pb-8 sm:mb-10">
+          <div className="flex flex-wrap items-center justify-between gap-4 mb-3 sm:mb-4">
             <div className="flex items-center gap-2">
               <span className="inline-block size-2 rounded-full bg-[#E86A24]" />
               <span className="font-mono text-xs font-semibold uppercase tracking-widest text-[#7C756B]">
@@ -162,22 +162,48 @@ export default function ProductPage() {
             </div>
           </div>
 
-          <h1 className="font-serif text-[length:clamp(2.5rem,4.5vw,4.25rem)] font-normal leading-[1.1] tracking-tight text-[#1A1816]">
+          <h1 className="font-serif text-[length:clamp(2.25rem,4.5vw,4.25rem)] font-normal leading-[1.1] tracking-tight text-[#1A1816]">
             From Campus to Career.
           </h1>
-          <p className="mt-3 font-serif italic text-[length:var(--text-h3)] text-[#635C52]">
+          <p className="mt-2 sm:mt-3 font-serif italic text-[length:var(--text-h3)] text-[#635C52]">
             GUGANEX — The 2027 Job-Ready Kit 2.0
           </p>
 
-          <p className="mt-4 max-w-[48rem] text-[length:var(--text-body-lg)] leading-relaxed text-[#4A443D]">
+          <p className="mt-3 sm:mt-4 max-w-[48rem] text-[length:var(--text-body-lg)] leading-relaxed text-[#4A443D]">
             Build your resume, practise for interviews and organise your job search in one practical digital toolkit.
           </p>
+
+          {/* Top Product CTA (Visible without scrolling on mobile) */}
+          <div className="mt-5 flex flex-wrap items-center gap-3">
+            <a
+              href={buyUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex items-center justify-center gap-2 rounded-xl bg-[#1A1816] px-6 py-3.5 font-mono text-xs sm:text-sm font-medium text-white transition-all hover:bg-[#E86A24] active:scale-[0.99] text-center"
+            >
+              <span>Get the Kit · {price}</span>
+              <ArrowRight className="size-4 group-hover:translate-x-1 transition-transform" />
+            </a>
+            <span className="font-mono text-xs text-[#7C756B] flex items-center gap-1.5">
+              <ShieldCheck className="size-4 text-[#E86A24]" />
+              Instant Digital Download
+            </span>
+          </div>
         </div>
 
         {/* Main Editorial Grid: Gallery (Left 7 cols) & Purchase Panel (Right 5 cols) */}
         <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-12">
           {/* Left Column: Product Gallery Viewer */}
           <div className="lg:col-span-7 flex flex-col gap-5">
+            <div className="flex items-center justify-between">
+              <span className="font-mono text-xs font-semibold uppercase tracking-widest text-[#E86A24]">
+                Illustrative product showcases
+              </span>
+              <span className="font-mono text-xs text-[#7C756B]">
+                Graphic {activeAssetIndex + 1} of {productAssets.length}
+              </span>
+            </div>
+
             {/* Main Stage Image */}
             <div className="relative overflow-hidden rounded-2xl border border-[#E6E1DA] bg-white p-3 shadow-xs">
               <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#FAF7F2]">
@@ -197,7 +223,7 @@ export default function ProductPage() {
                   </span>
                 </div>
                 <span>
-                  Graphic {activeAssetIndex + 1} of {productAssets.length}
+                  Illustrative showcase {activeAssetIndex + 1} of {productAssets.length}
                 </span>
               </div>
             </div>
@@ -232,7 +258,7 @@ export default function ProductPage() {
 
             {/* Current Asset Detailed Caption */}
             <div className="rounded-xl border border-[#E6E1DA] bg-[#FAF7F2] p-4 text-xs text-[#595248]">
-              <span className="font-semibold text-[#1A1816]">Asset detail: </span>
+              <span className="font-semibold text-[#1A1816]">Illustrative product showcase detail: </span>
               {currentAsset.description}
             </div>
           </div>
@@ -268,7 +294,7 @@ export default function ProductPage() {
                   </span>
                   <span className="text-xs text-[#7C756B] font-mono">INR</span>
                 </div>
-                <p className="text-xs text-[#595248] mt-1">One-time payment · Lifetime access</p>
+                <p className="text-xs text-[#595248] mt-1">One-time payment · Digital download</p>
               </div>
               <span className="rounded-full bg-[#FAF7F2] border border-[#E6E1DA] px-3 py-1 font-mono text-xs text-[#595248]">
                 No subscription
