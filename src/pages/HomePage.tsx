@@ -18,19 +18,19 @@ export default function HomePage() {
       <div id="home" data-webild-section="HeroBoardFrame" data-webild-section-id="HeroBoardFrame-1" data-section="home">
         <HeroBoardFrame
           className="bg-transparent"
-          tag="GUGANEX Digital Kits"
-          title="Practical digital kits for work and everyday life."
-          description="Essential digital guides, editable career templates, and interview toolkits crafted for job-seekers and freshers across India."
+          tag="GUGANEX — The 2027 Job-Ready Kit 2.0"
+          title="From Campus to Career."
+          description="Build your resume, practise for interviews and organise your job search in one practical digital toolkit."
           primaryButton={{
-            text: "Explore the Catalog",
-            href: "/#catalog"
-          }}
-          secondaryButton={{
             text: "Get the Kit · ₹199",
             href: "https://superprofile.bio/vp/2027-job-ready-kit"
           }}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1796981014430-jzbnkhoc.png?_wi=1"
-          imageAlt="The 2027 Job-Ready Kit Cover"
+          secondaryButton={{
+            text: "Explore the Catalog",
+            href: "/#catalog"
+          }}
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1797681651531-uef34g6h.png"
+          imageAlt="GUGANEX The 2027 Job-Ready Kit 2.0 cover graphic showing laptop with toolkit overview"
           introDelay={1.2}
           kpis={[]}
         />
@@ -40,19 +40,19 @@ export default function HomePage() {
         <GalleryTiltCards
           id="catalog"
           tag="Featured Catalog"
-          title="The 2027 Job-Ready Kit"
-          description="The complete job preparation bundle for students and freshers: 5 editable resumes, 100 interview Q&As, and 18 message templates."
+          title="GUGANEX — The 2027 Job-Ready Kit 2.0"
+          description="15 editable Word resume templates, 200 interview Q&As, 40 recruiter message scripts, placement workbook, Excel dashboard, and career guides in 1 ZIP."
           linkLabel="View Product Details"
           ariaLabel="GUGANEX Catalog"
           items={[
             {
-              title: "The 2027 Job-Ready Kit",
-              tag: "Job Prep Kit",
+              title: "GUGANEX — The 2027 Job-Ready Kit 2.0",
+              tag: "Job Prep Kit 2.0",
               date: "₹199 · Instant Download",
-              description: "5 Editable Resumes, 100 Interview Q&As with sample answers, and 18 Message Templates for applications & follow-ups. Made for early-career applicants in India.",
+              description: "15 Editable Resumes, 200 Interview Q&As, 40 Recruiter Messages, 10 Cover Letters, Excel Job Tracker & 100 Practice Questions. Download 45 digital files in 1 ZIP.",
               href: "/product/2027-job-ready-kit",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1796981014430-jzbnkhoc.png?_wi=2",
-              imageAlt: "The 2027 Job-Ready Kit Cover"
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1797681651531-uef34g6h.png",
+              imageAlt: "GUGANEX The 2027 Job-Ready Kit 2.0 Cover"
             }
           ]}
         />
@@ -61,22 +61,22 @@ export default function HomePage() {
       <div id="about" data-webild-section="AboutStatementIconRow" data-webild-section-id="AboutStatementIconRow-1" data-section="about" data-tone="card">
         <AboutStatementIconRow
           className="bg-transparent"
-          title="GUGANEX provides job-seekers and early-career applicants across India with practical, structured digital toolkits to excel in applications and interviews."
+          title="GUGANEX provides job-seekers and early-career applicants across India with 8 practical career collections, 45 digital files, and 1 complete Job-Ready Kit 2.0."
           items={[
             {
               icon: "download",
               title: "Instant delivery",
-              description: "Access your PDF guides and editable templates immediately after purchase."
+              description: "Access all 45 digital files in one ZIP archive immediately after purchase."
             },
             {
               icon: "code",
               title: "Structured templates",
-              description: "100 interview Q&As, 18 message scripts, and 5 editable resume formats ready to use."
+              description: "15 editable Word resumes, 200 interview Q&As, 40 recruiter messages, and Excel job search tracker."
             },
             {
               icon: "shield-check",
               title: "Dedicated support",
-              description: "Email us anytime at guganexin@gmail.com for assistance with your purchase."
+              description: "Email us anytime at guganexin@gmail.com for prompt assistance with your purchase."
             }
           ]}
         />
@@ -86,21 +86,28 @@ export default function HomePage() {
         <FeaturesBentoWidgets
           className="bg-transparent"
           tag="Kit Highlights"
-          title="Everything inside The 2027 Job-Ready Kit"
-          description="Designed specifically for students, freshers, and early-career job-seekers in India."
-          backgroundImageSrc="https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1796981014430-jzbnkhoc.png"
+          title="Everything inside The 2027 Job-Ready Kit 2.0"
+          description="8 career collections and 45 digital files packaged into one instant ZIP download for students and freshers."
+          backgroundImageSrc="https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1797681651531-uef34g6h.png"
           items={[
             {
+              tag: "Resumes",
+              title: "15 Editable Resume Templates",
+              description: "15 MS Word (.docx) resume formats pre-filled with role-specific sample content + 15 PDF previews and editing guide.",
+              value: "15",
+              valueLabel: "templates & previews"
+            },
+            {
               tag: "Q&A Guide",
-              title: "100 Interview Q&As",
-              description: "Sample answers you can adapt for technical, HR, and behavioral questions.",
-              value: "100",
+              title: "200 Interview Q&As",
+              description: "Comprehensive sample answers covering HR, technical screening, and behavioral rounds using the STAR method.",
+              value: "200",
               valueLabel: "questions & answers"
             },
             {
               tag: "Outreach",
-              title: "18 Message Templates",
-              description: "Ready-to-use copy for job applications, referral requests, and interview follow-ups.",
+              title: "40 Recruiter Message Templates",
+              description: "Ready-to-use copy for job applications, cold emails, referral requests, and interview follow-ups.",
               tags: [
                 "Applications",
                 "Referrals",
@@ -110,14 +117,32 @@ export default function HomePage() {
               ]
             },
             {
-              title: "Interview Answer Preview",
-              description: "See a sample answer you can adapt for your own interview.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1796981014429-y7coh56z.png",
-              imageAlt: "100 Interview Q&As Sample Page"
+              title: "Premium Resume Collection",
+              description: "15 editable Word resume templates for IT, engineering, business, HR, finance, design & freshers.",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1797681651533-okuimb8k.png",
+              imageAlt: "15 Editable Word Resume Templates Preview"
             },
             {
-              title: "Package Details",
-              description: "Practical digital package built for early-career applicants in India.",
+              title: "Interview & Placement Prep",
+              description: "200 interview Q&As, STAR method examples, placement workbook & 100 practice questions with solutions.",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1797681651536-qzf4ic94.png",
+              imageAlt: "200 Interview Q&As and Placement Preparation Workbook Preview"
+            },
+            {
+              title: "Career Guides & Messages",
+              description: "LinkedIn Profile Mastery, 40 recruiter message scripts, 10 cover letters & salary negotiation guide.",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1797681651538-r4pg1kzv.png",
+              imageAlt: "LinkedIn Mastery and Recruiter Message Templates Preview"
+            },
+            {
+              title: "Dashboard & AI Prompts",
+              description: "Editable Excel job search dashboard, 30-day action plan, 50 AI career prompts & 3 portfolio templates.",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1797681651539-quqsgvsn.png",
+              imageAlt: "Excel Job Search Dashboard and 30-Day Action Plan Preview"
+            },
+            {
+              title: "Package Specifications",
+              description: "Complete job-ready digital toolkit for students, freshers, and early-career applicants in India.",
               rows: [
                 {
                   label: "Price",
@@ -125,25 +150,17 @@ export default function HomePage() {
                 },
                 {
                   label: "Format",
-                  value: "PDF & Editable"
+                  value: "Word, PDF, Excel, TXT"
+                },
+                {
+                  label: "Files",
+                  value: "45 Files (1 ZIP)"
                 },
                 {
                   label: "Delivery",
                   value: "Instant Download"
                 }
               ]
-            },
-            {
-              title: "Message Scripts",
-              description: "Clear scripts for applications, referral requests, and follow-ups.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1796981014427-xg5kqnoq.png",
-              imageAlt: "18 Message Templates Sample Page"
-            },
-            {
-              title: "Direct Support",
-              description: "Need help with your purchase? We are here to assist.",
-              value: "Email",
-              valueLabel: "guganexin@gmail.com"
             }
           ]}
         />
@@ -161,23 +178,23 @@ export default function HomePage() {
           items={[
             {
               title: "How do I get the kit after buying?",
-              description: "After completing your payment on SuperProfile, you get immediate download access on screen and via email."
+              description: "After completing your payment on SuperProfile for ₹199, you get immediate download access on screen and via email."
             },
             {
-              title: "What file formats are included in the kit?",
-              description: "You receive PDF guides along with editable template formats for resumes and message scripts."
+              title: "What exact contents and file formats are included in Kit 2.0?",
+              description: "You receive one ZIP file containing 45 digital files across Word (.docx), PDF, Excel (.xlsx), and TXT formats: 15 editable Word resumes, 15 PDF previews & guide, 200 interview Q&As, 40 recruiter messages, 10 cover letters, LinkedIn guide, 100 aptitude practice questions with solutions, Excel job search dashboard, 30-day action plan, 50 AI prompts, and 3 portfolio templates."
             },
             {
-              title: "Who is The 2027 Job-Ready Kit designed for?",
-              description: "It is built for students, freshers, and early-career job-seekers in India aiming for internships and full-time roles."
+              title: "Who is The 2027 Job-Ready Kit 2.0 designed for?",
+              description: "It is built for students, freshers, and early-career job-seekers in India aiming for campus placements, off-campus jobs, and internships."
             },
             {
-              title: "Is the payment secure?",
-              description: "Yes, payments are processed securely via SuperProfile for ₹199 with instant download delivery."
+              title: "Is there any physical shipping or recurring subscription?",
+              description: "No physical shipping or recurring subscription. It is a single ₹199 one-time payment for an instant digital ZIP download."
             },
             {
               title: "How can I contact customer support?",
-              description: "For any questions or support with your download, email us at guganexin@gmail.com."
+              description: "For any questions or support with your download, email us directly at guganexin@gmail.com."
             }
           ]}
           help={{
@@ -188,7 +205,7 @@ export default function HomePage() {
               text: "Email Support",
               href: "mailto:guganexin@gmail.com"
             },
-            imageSrc: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1796981014430-jzbnkhoc.png?_wi=3",
+            imageSrc: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1797681651531-uef34g6h.png",
             imageAlt: "GUGANEX Support"
           }}
         />
@@ -196,7 +213,7 @@ export default function HomePage() {
 
       <div id="statement-dark-panel-board-1" data-webild-section="StatementDarkPanelBoard" data-webild-section-id="StatementDarkPanelBoard-1" data-section="statement-dark-panel-board-1">
         <StatementDarkPanelBoard
-          title="Get The 2027 Job-Ready Kit today for ₹199"
+          title="Get GUGANEX — The 2027 Job-Ready Kit 2.0 today for ₹199"
           primaryCta={{
             text: "Get the Kit · ₹199",
             href: "https://superprofile.bio/vp/2027-job-ready-kit"
@@ -205,8 +222,8 @@ export default function HomePage() {
             text: "Email Support",
             href: "mailto:guganexin@gmail.com"
           }}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1796981014430-jzbnkhoc.png?_wi=4"
-          imageAlt="The 2027 Job-Ready Kit Cover"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1797681651531-uef34g6h.png"
+          imageAlt="GUGANEX The 2027 Job-Ready Kit 2.0 Cover"
         />
       </div>
     </>

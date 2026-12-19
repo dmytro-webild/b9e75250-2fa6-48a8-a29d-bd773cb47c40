@@ -45,7 +45,7 @@ export default function Layout() {
               title: "Products",
               links: [
                 {
-                  text: "The 2027 Job-Ready Kit",
+                  text: "The 2027 Job-Ready Kit 2.0",
                   href: "/product/2027-job-ready-kit"
                 },
                 {
