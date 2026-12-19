@@ -8,6 +8,7 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarFloatingPill
           brand="GUGANEX"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1797682143098-o64qhcfd.png"
           navItems={[
             {
               name: "Catalog",
@@ -39,6 +40,7 @@ export default function Layout() {
       <footer data-webild-section="Footer" data-section="footer">
         <FooterTrayWordmark
           brand="GUGANEX"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1797682143098-o64qhcfd.png"
           wordmark="GUGANEX"
           columns={[
             {
