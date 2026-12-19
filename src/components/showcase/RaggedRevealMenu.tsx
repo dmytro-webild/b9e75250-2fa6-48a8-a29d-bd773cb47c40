@@ -400,7 +400,7 @@ export default function RaggedRevealMenu({
     label: "Job Prep Kit",
     meta: "₹199",
     href: "/product/2027-job-ready-kit",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1797681651531-uef34g6h.png",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1797681651531-uef34g6h.png?_wi=1",
     imageAlt: "GUGANEX The 2027 Job-Ready Kit 2.0 Cover",
   },
   leafColors = LEAVES,
