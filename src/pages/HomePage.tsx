@@ -29,7 +29,7 @@ export default function HomePage() {
             text: "Explore the Catalog",
             href: "/#catalog"
           }}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1797681651531-uef34g6h.png"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1797681651531-uef34g6h.png?_wi=2"
           imageAlt="GUGANEX The 2027 Job-Ready Kit 2.0 cover graphic showing laptop with toolkit overview"
           introDelay={1.2}
           kpis={[]}
@@ -51,7 +51,7 @@ export default function HomePage() {
               date: "₹199 · Instant Download",
               description: "15 Editable Resumes, 200 Interview Q&As, 40 Recruiter Messages, 10 Cover Letters, Excel Job Tracker & 100 Practice Questions. Download 45 digital files in 1 ZIP.",
               href: "/product/2027-job-ready-kit",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1797681651531-uef34g6h.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1797681651531-uef34g6h.png?_wi=3",
               imageAlt: "GUGANEX The 2027 Job-Ready Kit 2.0 Cover"
             }
           ]}
@@ -205,7 +205,7 @@ export default function HomePage() {
               text: "Email Support",
               href: "mailto:guganexin@gmail.com"
             },
-            imageSrc: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1797681651531-uef34g6h.png",
+            imageSrc: "https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1797681651531-uef34g6h.png?_wi=4",
             imageAlt: "GUGANEX Support"
           }}
         />
@@ -222,7 +222,7 @@ export default function HomePage() {
             text: "Email Support",
             href: "mailto:guganexin@gmail.com"
           }}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1797681651531-uef34g6h.png"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NHnVMRfWX3sTsU11Kv85EnW99f/uploaded-1797681651531-uef34g6h.png?_wi=5"
           imageAlt="GUGANEX The 2027 Job-Ready Kit 2.0 Cover"
         />
       </div>
